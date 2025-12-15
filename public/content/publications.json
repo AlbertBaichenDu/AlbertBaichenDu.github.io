@@ -1,0 +1,35 @@
+[
+  {
+    "id": "p1",
+    "title": "Articulatory Dynamics of Coronal Stops in Spontaneous Speech",
+    "authors": ["Elena Vance", "Robert T. Chen"],
+    "venue": "Journal of Phonetics",
+    "year": 2024,
+    "abstract": "Using ultrasound tongue imaging, we analyze the variability of tongue tip constriction degree in connected speech, arguing for a gestural approach to lenition processes.",
+    "tags": ["Articulatory Phonetics", "Ultrasound", "Lenition"],
+    "link": "#",
+    "pdf": "#"
+  },
+  {
+    "id": "p2",
+    "title": "Perceptual cues to coda glottalization in American English",
+    "authors": ["Sarah Miller", "Elena Vance"],
+    "venue": "JASA",
+    "year": 2023,
+    "abstract": "This study examines the role of creaky voice and vowel duration as redundant cues for coda stop identification in noisy environments.",
+    "tags": ["Speech Perception", "Acoustics", "Glottalization"],
+    "link": "#",
+    "pdf": "#"
+  },
+  {
+    "id": "p3",
+    "title": "The Phonology of Tone Sandhi: A Cross-Linguistic Survey",
+    "authors": ["Elena Vance"],
+    "venue": "Laboratory Phonology",
+    "year": 2022,
+    "abstract": "A comprehensive review of tone sandhi phenomena, proposing a new representational framework that accounts for both categorical and gradient opaque interactions.",
+    "tags": ["Phonology", "Tone", "Typology"],
+    "link": "#",
+    "pdf": "#"
+  }
+]

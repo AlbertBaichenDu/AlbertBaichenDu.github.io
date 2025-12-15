@@ -1,0 +1,11 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <rect x="100" y="100" width="40" height="400" fill="#3b82f6"/>
+  <rect x="200" y="200" width="40" height="300" fill="#60a5fa"/>
+  <rect x="300" y="150" width="40" height="350" fill="#2563eb"/>
+  <rect x="400" y="300" width="40" height="200" fill="#1d4ed8"/>
+  <rect x="500" y="50" width="40" height="450" fill="#93c5fd"/>
+  <line x1="50" y1="500" x2="750" y2="500" stroke="#334155" stroke-width="4"/>
+  <line x1="100" y1="50" x2="100" y2="550" stroke="#334155" stroke-width="4"/>
+  <text x="50%" y="90%" font-family="sans-serif" font-size="48" fill="#334155" text-anchor="middle">Data Analytics</text>
+</svg>

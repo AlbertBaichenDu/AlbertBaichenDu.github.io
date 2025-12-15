@@ -1,0 +1,19 @@
+[
+  {
+    "id": "n1",
+    "date": "Oct 2024",
+    "title": "Presentation at ICPhS",
+    "summary": "I will be presenting our latest findings on vowel dynamics at the International Congress of Phonetic Sciences in Prague.",
+    "markdownFile": "icphs-2024.md",
+    "images": [
+      "./assets/images/news-icphs.svg",
+      "./assets/images/news-lab.svg"
+    ]
+  },
+  {
+    "id": "n2",
+    "date": "Aug 2024",
+    "title": "New Lab Equipment",
+    "summary": "The Phonetics Lab has just acquired a new portable ultrasound system for fieldwork."
+  }
+]

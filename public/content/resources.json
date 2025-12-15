@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "title": "Data Visualization with ggplot2",
+    "description": "A comprehensive guide to creating publication-ready plots for phonetic data using R and ggplot2.",
+    "type": "Tutorial",
+    "tags": ["R", "Data Viz", "Statistics"],
+    "markdownFile": "ggplot-guide.md"
+  },
+  {
+    "id": "r2",
+    "title": "Praat Scripting 101",
+    "description": "A collection of essential scripts for automating acoustic analysis workflows in Praat.",
+    "type": "Hack",
+    "tags": ["Praat", "Automation", "Scripting"],
+    "link": "https://github.com/example/praat-scripts"
+  },
+  {
+    "id": "r3",
+    "title": "Force Aligner Setup",
+    "description": "Step-by-step instructions for setting up the Montreal Forced Aligner on a local machine.",
+    "type": "Tool",
+    "tags": ["Python", "MFA", "Alignment"],
+    "markdownFile": "mfa-setup.md"
+  }
+]

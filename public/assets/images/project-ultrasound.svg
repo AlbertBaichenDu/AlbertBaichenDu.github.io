@@ -1,0 +1,6 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0f172a"/>
+  <path d="M100 300 Q 200 100 300 300 T 500 300 T 700 300" stroke="#3b82f6" stroke-width="10" fill="none"/>
+  <path d="M100 350 Q 200 150 300 350 T 500 350 T 700 350" stroke="#60a5fa" stroke-width="5" fill="none" opacity="0.6"/>
+  <text x="50%" y="90%" font-family="sans-serif" font-size="48" fill="#e2e8f0" text-anchor="middle">Ultrasound Imaging</text>
+</svg>

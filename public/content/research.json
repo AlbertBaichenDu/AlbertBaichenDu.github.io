@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pr1",
+    "title": "The Ultrasound Speech Atlas",
+    "description": "Creating an open-access database of synchronized audio and ultrasound video recordings of speech sounds from under-documented languages.",
+    "imageUrl": "./assets/images/project-ultrasound.svg",
+    "role": "Principal Investigator",
+    "technologies": ["Ultrasound", "Python", "Data Archiving"],
+    "status": "Ongoing",
+    "markdownFile": "ultrasound-atlas.md"
+  },
+  {
+    "id": "pr2",
+    "title": "PhonTools R Package",
+    "description": "Developing an open-source R package for normalizing vowel formant data and visualizing vowel spaces with trajectories.",
+    "imageUrl": "./assets/images/project-phontools.svg",
+    "role": "Maintainer",
+    "technologies": ["R", "Statistics", "Open Source"],
+    "status": "Ongoing",
+    "markdownFile": "phontools.md"
+  }
+]
